@@ -1,10 +1,8 @@
 from llm.engine import LLMEngine
 from agent.orchestrator import Orchestrator
 from tools.registry import ToolRegistry
-from dotenv import load_dotenv
 
 # Setup
-load_dotenv()
 llm = LLMEngine()
 tools = ToolRegistry()
 

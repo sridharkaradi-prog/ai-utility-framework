@@ -19,7 +19,7 @@ class TestConfig(unittest.TestCase):
     def test_timeout_defaults_on_invalid(self):
         os.environ["OLLAMA_TIMEOUT_SEC"] = "nope"
         cfg = importlib.reload(importlib.import_module("core.config")).config
-        self.assertEqual(cfg.OLLAMA_TIMEOUT_SEC, 60)
+        self.assertEqual(cfg.OLLAMA_TIMEOUT_SEC, 300)
 
 
 if __name__ == "__main__":

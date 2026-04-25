@@ -33,6 +33,7 @@ core/ -> config, logging, exceptions
 llm/ -> LLM abstraction
 agent/ -> orchestration logic
 tools/ -> tool registry
+tests/ -> unit tests
 
 ---
 
@@ -44,6 +45,9 @@ tools/ -> tool registry
 
 2. Install Ollama and ensure `ollama` is on your PATH.
 3. (Optional) Create a `.env` from `.env.example` and set `MODEL_NAME`.
+3. Pull a model (example):
+
+   `ollama pull llama3`
 4. Run:
 
    `python main.py`
